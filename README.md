@@ -1,10 +1,10 @@
 # Lab Authentication API
 
 ## Description
-A hands-on authentication API using Express.js, MySQL, and JWT. It features signup, login, logout, and a token-protected profile route. Postman was used to test all endpoints.
+An authentication service created with Express.js, MySQL, and JWT. It provides signup, login, logout, and profile endpoints. Security is ensured through bcrypt password hashing and JWT authentication.
 
 ## Author
-Karl Siquian
+Juan Carlos Gambol
 
 ## Tech Stack
 - Express.js
@@ -14,10 +14,10 @@ Karl Siquian
 - Postman
 
 ## Features
-- Secure user signup with bcrypt
-- Login & JWT token generation
+- Register users with hashed passwords
+- Authenticate users and issue JWT
 - Logout functionality
-- Profile access behind JWT middleware
+- Profile access restricted via token verification
 
 ## Installation
 1. Install required packages:
